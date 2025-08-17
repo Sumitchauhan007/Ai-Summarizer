@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { sendEmail } from "@/Ai-Summarizer/lib/email";
+import { sendEmail } from "@/lib/email";
 
 const Body = z.object({
   to: z.array(z.string().email()).min(1),
