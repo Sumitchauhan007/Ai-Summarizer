@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { groq, MODEL, SYSTEM_PROMPT } from "@/Ai-Summarizer/lib/groq";
+import { groq, MODEL, SYSTEM_PROMPT } from "@/lib/groq";
 
 const Body = z.object({
   transcript: z.string().min(1, "Transcript is required"),
