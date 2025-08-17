@@ -3,7 +3,7 @@ import Groq from "groq-sdk";
 
 export const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
 
-export const MODEL = "llama-3.3-8b-instant";
+export const MODEL = "openai/gpt-oss-20b";
 
 export const SYSTEM_PROMPT = `You are a precise meeting assistant. Follow the user's instruction. If the instruction is vague, default to:
 - Provide a concise summary
